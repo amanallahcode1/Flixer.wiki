@@ -8,7 +8,7 @@
  * Logged out users are directed to a page displaying the login screen.
 
 
-**2. Swipes(Left or Right) Movies**
+**2. Swipes (Left or Right)**
 ***
 
 * Logged in users can swipe right to a movie they like.
