@@ -7,25 +7,26 @@
  * Logged in users are directed to the main page which will display the first movie/show recommendation. 
  * Logged out users are directed to a page displaying the login screen.
 
-**2. Hosting on Heroku**
-***
 
-**3. Liking/Disliking Movies**
+**2. Liking/Disliking Movies**
 ***
 
 * Logged in users can swipe right to a movie they like.
 * Logged in users can swipe right to a movie they like.
 
-**4. Matchmaking**
+**3. Matchmaking**
 ***
 
 * Logged in users enter a unique code to join a 'private room' with another person.
 * If both swipe right to the same movie, a match is alerted to the user. 
 
-**5. Filtering by Streaming Service**
+**4. Filtering by Streaming Service**
 ***
 
 * Logged in users can filter which entertainment content they would like to see through picking a specific streaming service.
+
+**5. Hosting on Heroku**
+***
 
 **6. Bonus Features**
 ***
