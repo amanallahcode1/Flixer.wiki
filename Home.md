@@ -11,7 +11,7 @@ where users swipe right to "like" a movie or swipe left to "dislike" it. When a 
 ## [Database Schema](https://github.com/amanallahcode1/Flixer/wiki/Schema)
 
 ***
-#### Schema of the MongoDB database
+#### Schema of the PostgreSQL database
 
 ## [API Documentation](https://github.com/amanallahcode1/Flixer/wiki/Backend-Routes)
 ***
