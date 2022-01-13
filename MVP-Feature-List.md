@@ -12,7 +12,7 @@
 ***
 
 * Logged in users can swipe right to a movie they like.
-* Logged in users can swipe right to a movie they like.
+* Logged in users can swipe left to a movie they dislike and do not want to be matched with.
 
 **3. Matchmaking**
 ***
