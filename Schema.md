@@ -22,28 +22,14 @@
 | updatedAt   | datetime  | not null             |
 
 
-## comments
+## streaming_services
 
 | column name | data type |        details       |
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
-| content     | string    | not null             |
-| userId      | integer   | not null, fk         |
-| questionsId | integer   | not null, fk         |
+| name        | string    | not null             |
+| num_movies  | integer   | not null, fk         |
 | createdAt   | datetime  | not null             |
 | updatedAt   | datetime  | not null             |
-* userId references users table
-* questionId references questions table
 
-## votes
 
-| column name | data type |        details       |
-| ----------- | --------- | -------------------- |
-| id          | integer   | not null, serial, pk |
-| vote        | integer   | not null             |
-| userId      | integer   | not null, fk         |
-| commentId   | integer   | not null, fk         |
-| createdAt   | datetime  | not null             |
-| updatedAt   | datetime  | not null             |
-* userId references users table
-* commentId references comments table
