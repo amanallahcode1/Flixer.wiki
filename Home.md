@@ -1,6 +1,6 @@
 # Welcome to the Flixer wiki!
 
-Flixer, is a single-page application that finds a mutually liked movie or show between two or more people. It has a "tinder" like feel to it 
+Flixer, is an iOS and android app that finds a mutually liked movie or show between two or more people. It has a "tinder" like feel to it 
 where users swipe right to "like" a movie or swipe left to "dislike" it. When a match is found, it alerts both parties.
 
 ## [Feature List](https://github.com/amanallahcode1/Flixer/wiki/MVP-Feature-List)
